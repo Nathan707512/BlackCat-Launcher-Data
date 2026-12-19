@@ -1,0 +1,11 @@
+{
+  "games": [
+    {
+      "id": "clearwater",
+      "title": "ClearWater Region",
+      "version": "1.0.0",
+      "downloadUrl": "https://github.com/Nathan707512/BlackCat-Launcher-Data/releases/download/v1.0.0/ClearWater.Region.zip",
+      "exeName": "ClearWater Region.exe"
+    }
+  ]
+}
